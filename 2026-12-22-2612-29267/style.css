@@ -1952,6 +1952,11 @@ body.mode-thumbnail {
   width: 1188px;
 }
 
+/* 図の大きさによらず，見出しと論文名は縮めない（縦に長い図に押されて，下の論文名が切れていた） */
+.thumb-header, .thumb-headline, .thumb-paper-bar {
+  flex: none;
+}
+
 .thumb-header {
   display: flex;
   align-items: center;
@@ -2014,7 +2019,7 @@ body.mode-thumbnail {
 /* Representative figure card */
 .thumb-figure-card {
   position: relative;
-  flex: 1 1 auto;
+  flex: 1 1 0;
   min-height: 0;
   width: 750px;
   background: #ffffff;
@@ -2112,6 +2117,7 @@ body.mode-thumbnail {
   margin-top: 10px;
   font-size: 20px;
   font-weight: 700;
+  line-height: 1.35;
   color: #35465c;
   white-space: nowrap;
   overflow: hidden;
@@ -2267,10 +2273,6 @@ body.mode-thumbnail {
 .slide .text-24 {
     font-size: 24px;
     line-height: 1.5
-}
-.slide .text-navy {
-    --tw-text-opacity: 1;
-    color: rgb(31 56 100 / var(--tw-text-opacity, 1))
 }
 .slide .ring {
     --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
