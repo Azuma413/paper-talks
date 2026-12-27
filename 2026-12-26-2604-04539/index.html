@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>【論文解説】ヒューマノイドの歩行を約20分で学習！PPOを超えるoff-policy強化学習 FlashSAC | Paper Talks</title>
+<title>【論文解説】FlashSAC：ヒューマノイドの歩行を約20分で学習！PPOを超えるoff-policy強化学習 | Paper Talks</title>
 <meta name="description" content="RSS 2026 の最優秀論文賞を受賞した FlashSAC を解説します．FlashSAC は，勾配更新の回数を減らす代わりにモデルとバッチを大きくし，重み・特徴・勾配のノルムを抑えてクリティックを安定させる off-policy 強化学習の手法です．60 以上のタスクで評価し，高次元のタスクでは PPO を大きく上">
-<meta property="og:title" content="【論文解説】ヒューマノイドの歩行を約20分で学習！PPOを超えるoff-policy強化学習 FlashSAC | Paper Talks">
+<meta property="og:title" content="【論文解説】FlashSAC：ヒューマノイドの歩行を約20分で学習！PPOを超えるoff-policy強化学習 | Paper Talks">
 <meta property="og:description" content="RSS 2026 の最優秀論文賞を受賞した FlashSAC を解説します．FlashSAC は，勾配更新の回数を減らす代わりにモデルとバッチを大きくし，重み・特徴・勾配のノルムを抑えてクリティックを安定させる off-policy 強化学習の手法です．60 以上のタスクで評価し，高次元のタスクでは PPO を大きく上">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://azuma413.github.io/paper-talks/2026-12-26-2604-04539/">
@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="../site.css"></head>
 <body><header><a href="../">Paper Talks</a>　論文解説</header>
 <main><time>2026-12-26</time>　<a href="https://youtu.be/wtJ_s5xQZ8Y">YouTube で見る ↗</a>
-<h1>【論文解説】ヒューマノイドの歩行を約20分で学習！PPOを超えるoff-policy強化学習 FlashSAC</h1>
+<h1>【論文解説】FlashSAC：ヒューマノイドの歩行を約20分で学習！PPOを超えるoff-policy強化学習</h1>
 <iframe src="slides.html" title="スライド" allowfullscreen></iframe>
 <a href="slides.html">スライドを開く ↗</a>　クリックまたは左右キーで移動
 <section><h2>要約</h2><p>RSS 2026 の最優秀論文賞を受賞した FlashSAC を解説します．FlashSAC は，勾配更新の回数を減らす代わりにモデルとバッチを大きくし，重み・特徴・勾配のノルムを抑えてクリティックを安定させる off-policy 強化学習の手法です．60 以上のタスクで評価し，高次元のタスクでは PPO を大きく上回りました．実機の Unitree G1 では，平地歩行の学習時間が PPO の約 3 時間に対して約 20 分でした．動画では，どの部品が効いているのか，実機の比較で報酬の重みがどう違うのかも読み解きます．</p>

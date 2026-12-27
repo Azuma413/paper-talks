@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>【論文解説】RUA-R1: 7 種類のシミュレータの強化学習だけで，VLM が実機ロボットを動かす | Paper Talks</title>
+<title>【論文解説】RUA-R1：7 種類のシミュレータの強化学習だけで，VLM が実機ロボットを動かす | Paper Talks</title>
 <meta name="description" content="オープンな VLM（Qwen3.8-27B）を，デモなしのオンライン強化学習だけで 7 種類のシミュレータにまたがって学習した RUA-R1 を解説します．座標とツールをそろえる RUA-Harness，学習則の DAGPO，遅いシミュレータの試行も確保する RUA-Infra を順に説明します．4 ベンチマークの平均">
-<meta property="og:title" content="【論文解説】RUA-R1: 7 種類のシミュレータの強化学習だけで，VLM が実機ロボットを動かす | Paper Talks">
+<meta property="og:title" content="【論文解説】RUA-R1：7 種類のシミュレータの強化学習だけで，VLM が実機ロボットを動かす | Paper Talks">
 <meta property="og:description" content="オープンな VLM（Qwen3.8-27B）を，デモなしのオンライン強化学習だけで 7 種類のシミュレータにまたがって学習した RUA-R1 を解説します．座標とツールをそろえる RUA-Harness，学習則の DAGPO，遅いシミュレータの試行も確保する RUA-Infra を順に説明します．4 ベンチマークの平均">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://azuma413.github.io/paper-talks/2026-12-27-2612-41437/">
@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="../site.css"></head>
 <body><header><a href="../">Paper Talks</a>　論文解説</header>
 <main><time>2026-12-27</time>　<a href="https://youtu.be/JCEyhQZXJF4">YouTube で見る ↗</a>
-<h1>【論文解説】RUA-R1: 7 種類のシミュレータの強化学習だけで，VLM が実機ロボットを動かす</h1>
+<h1>【論文解説】RUA-R1：7 種類のシミュレータの強化学習だけで，VLM が実機ロボットを動かす</h1>
 <iframe src="slides.html" title="スライド" allowfullscreen></iframe>
 <a href="slides.html">スライドを開く ↗</a>　クリックまたは左右キーで移動
 <section><h2>要約</h2><p>オープンな VLM（Qwen3.8-27B）を，デモなしのオンライン強化学習だけで 7 種類のシミュレータにまたがって学習した RUA-R1 を解説します．座標とツールをそろえる RUA-Harness，学習則の DAGPO，遅いシミュレータの試行も確保する RUA-Infra を順に説明します．4 ベンチマークの平均成功率は 19.9% から 80.0% に上がり，条件を変えた LIBERO-PRO でも 88.3% でした．後半では，シミュレータの種類を増やした効果がどの数字に表れるのか，実機での速さの差をどう読むかを，論文の表から計算して確かめます．</p>

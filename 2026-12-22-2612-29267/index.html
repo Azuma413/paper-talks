@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>【論文解説】2,000 体のヒューマノイドがチーム報酬だけで協力を学ぶ MA-BPTT | Paper Talks</title>
+<title>【論文解説】MA-BPTT：2,000 体のヒューマノイドがチーム報酬だけで協力を学ぶ | Paper Talks</title>
 <meta name="description" content="マルチエージェント強化学習の論文 MA-BPTT（arXiv:2612.29267）を解説します．MA-BPTT は，1 体分の微分可能なワールドモデルを学習し，それを人数分だけ複製してチームのロールアウトを想像します．チームのリターンを逆伝播するので，各エージェントのクレジットを，仲間の探索ノイズを含まない形で計算で">
-<meta property="og:title" content="【論文解説】2,000 体のヒューマノイドがチーム報酬だけで協力を学ぶ MA-BPTT | Paper Talks">
+<meta property="og:title" content="【論文解説】MA-BPTT：2,000 体のヒューマノイドがチーム報酬だけで協力を学ぶ | Paper Talks">
 <meta property="og:description" content="マルチエージェント強化学習の論文 MA-BPTT（arXiv:2612.29267）を解説します．MA-BPTT は，1 体分の微分可能なワールドモデルを学習し，それを人数分だけ複製してチームのロールアウトを想像します．チームのリターンを逆伝播するので，各エージェントのクレジットを，仲間の探索ノイズを含まない形で計算で">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://azuma413.github.io/paper-talks/2026-12-22-2612-29267/">
@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="../site.css"></head>
 <body><header><a href="../">Paper Talks</a>　論文解説</header>
 <main><time>2026-12-22</time>　<a href="https://youtu.be/tEbg86Asft4">YouTube で見る ↗</a>
-<h1>【論文解説】2,000 体のヒューマノイドがチーム報酬だけで協力を学ぶ MA-BPTT</h1>
+<h1>【論文解説】MA-BPTT：2,000 体のヒューマノイドがチーム報酬だけで協力を学ぶ</h1>
 <iframe src="slides.html" title="スライド" allowfullscreen></iframe>
 <a href="slides.html">スライドを開く ↗</a>　クリックまたは左右キーで移動
 <section><h2>要約</h2><p>マルチエージェント強化学習の論文 MA-BPTT（arXiv:2612.29267）を解説します．MA-BPTT は，1 体分の微分可能なワールドモデルを学習し，それを人数分だけ複製してチームのロールアウトを想像します．チームのリターンを逆伝播するので，各エージェントのクレジットを，仲間の探索ノイズを含まない形で計算できます．2,000 体で文字を作る Formation，30 体ずつが行き違う Counterflow，13 体で守る Football の 3 課題で，MAPPO と比べた結果を紹介します．数字の読み方や，自分の研究で使うときに気を付けたい条件も話します．</p>
