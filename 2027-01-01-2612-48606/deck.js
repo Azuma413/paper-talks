@@ -107,7 +107,7 @@ const slides = [
                         ['履歴をそのまま渡す', '過去の観測の列'],
                         ['特徴を学習して蓄える', 'メモリバンクの特徴'],
                         ['明示的に書き出す', '要約文，キーフレーム，状態の記録'],
-                    ], highlightRow: 2, rowAnchors: { 0: 'row-hist', 1: 'row-feat', 2: 'row-explicit' }, colWidths: [480, 690] }), jsxRuntimeExports.jsx(Step, { n: 1, anchor: "fixed", children: jsxRuntimeExports.jsx(Note, { label: "\u8AB2\u984C", children: "\u30E9\u30D9\u30EB\u306F\u5B66\u7FD2\u4E2D\u305A\u3063\u3068\u56FA\u5B9A\u3067\uFF0C\u629C\u3051\u305F\u60C5\u5831\u306F\u629C\u3051\u305F\u307E\u307E" }) }), jsxRuntimeExports.jsx(Callout, { n: 1, title: "\u3053\u306E\u8AD6\u6587\u306E\u554F\u3044", anchor: "question", children: "\u6700\u521D\u306E\u30E9\u30D9\u30EB\u3092\u8D85\u3048\u3066\uFF0C\u8A18\u61B6\u305D\u306E\u3082\u306E\u3092\u826F\u304F\u3067\u304D\u308B\u304B\uFF1F" })] })),
+                    ], highlightRow: 2, rowAnchors: { 0: 'row-hist', 1: 'row-feat', 2: 'row-explicit' }, colWidths: [480, 690] }), jsxRuntimeExports.jsx(Step, { n: 1, anchor: "fixed", children: jsxRuntimeExports.jsx(Note, { label: "\u8AB2\u984C", children: "\u30E9\u30D9\u30EB\u306F\u5B66\u7FD2\u4E2D\u305A\u3063\u3068\u56FA\u5B9A\u3067\uFF0C\u629C\u3051\u305F\u60C5\u5831\u306F\u629C\u3051\u305F\u307E\u307E" }) }), jsxRuntimeExports.jsx(Callout, { n: 1, title: "\u3053\u306E\u8AD6\u6587\u306E\u554F\u3044", anchor: "question", children: "\u6700\u521D\u306E\u30E9\u30D9\u30EB\u306E\u307E\u307E\u306B\u305B\u305A\uFF0C\u8A18\u61B6\u305D\u306E\u3082\u306E\u3092\u826F\u304F\u3067\u304D\u308B\u304B\uFF1F" })] })),
     },
     {
         id: 's04',
@@ -146,13 +146,13 @@ const slides = [
         id: 's06',
         chapter: '手法',
         sec: '最適化',
-        title: '失敗を批評文にして 2 つのプロンプトを直す',
+        title: '失敗を自然言語のフィードバックにして 2 つのプロンプトを直す',
         msg: 'モデルの重みは更新せず，プロンプト φ と θ だけを書き直す',
         steps: 3,
         body: () => (jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [jsxRuntimeExports.jsxs(Svg, { w: 1184, h: 196, children: [jsxRuntimeExports.jsx(SvgBox, { x: 0, y: 4, w: 340, h: 112, label: "1. \u30D5\u30A9\u30EF\u30FC\u30C9", sub: "\u30E9\u30D9\u30EB\u3092\u4ED8\u3051\uFF0C\u8A18\u61B6\u3068\u884C\u52D5\u3092\u4E88\u6E2C", tone: "blue", anchor: "fwd" }), jsxRuntimeExports.jsx(Arrow, { x1: 350, y1: 60, x2: 412, y2: 60, n: 1 }), jsxRuntimeExports.jsx(SvgBox, { x: 422, y: 4, w: 340, h: 112, label: "2. \u30D0\u30C3\u30AF\u30EF\u30FC\u30C9", sub: "\u5916\u308C\u305F\u539F\u56E0\u3092\u6587\u7AE0\u3067\u8A3A\u65AD", tone: "blue", n: 1, anchor: "bwd" }), jsxRuntimeExports.jsx(Arrow, { x1: 772, y1: 60, x2: 834, y2: 60, n: 2 }), jsxRuntimeExports.jsx(SvgBox, { x: 844, y: 4, w: 340, h: 112, label: "3. \u66F8\u304D\u76F4\u3057", sub: "\u8A3A\u65AD\u3092\u307E\u3068\u3081\u3066 \u03C6 \u3068 \u03B8 \u3092\u66F4\u65B0", tone: "accent", n: 2, anchor: "rev" }), jsxRuntimeExports.jsxs(Step, { as: "g", n: 2, fx: "fade", children: [jsxRuntimeExports.jsx("path", { d: "M1014,120 V164 H170 V134", fill: "none", stroke: palette.navy, strokeWidth: 3 }), jsxRuntimeExports.jsx("path", { d: "M170,120 L162,136 L178,136 Z", fill: palette.navy }), jsxRuntimeExports.jsx("text", { x: 592, y: 190, textAnchor: "middle", fontSize: 20, fill: palette.ink, children: "\u30C7\u30E2\u3092 5 \u672C\u305A\u3064\u9078\u3073\u76F4\u3057\u3066\uFF0C5 \u56DE\u304F\u308A\u8FD4\u3059" })] })] }), jsxRuntimeExports.jsx(Step, { n: 2, children: jsxRuntimeExports.jsx(KeyPoints, { columns: 2, numbered: false, points: [
                             { title: 'アノテータのプロンプト φ', text: '何を覚えるか（フィールドと中身）を決める', tone: 'accent', anchor: 'phi' },
                             { title: 'ポリシーのプロンプト θ', text: '記憶をどう更新し，どう使うかを決める', anchor: 'theta' },
-                        ] }) }), jsxRuntimeExports.jsx(Callout, { n: 3, tone: "blue", title: "\u89E3\u8AAC\u8005\u306E\u8AAD\u307F", anchor: "read", children: "\u6279\u8A55\u6587\u3067\u76F4\u3059\u4ED5\u7D44\u307F\u306F\u65E2\u5B58\uFF0E\u8DB3\u3057\u305F\u306E\u306F\uFF0C\u30E9\u30D9\u30EB\u3092\u4F5C\u308B\u5074\u3082\u76F4\u3059\u3053\u3068" })] })),
+                        ] }) }), jsxRuntimeExports.jsx(Callout, { n: 3, tone: "blue", title: "\u89E3\u8AAC\u8005\u306E\u8AAD\u307F", anchor: "read", children: "\u30D5\u30A3\u30FC\u30C9\u30D0\u30C3\u30AF\u3067\u76F4\u3059\u4ED5\u7D44\u307F\u306F\u65E2\u5B58\uFF0E\u8DB3\u3057\u305F\u306E\u306F\uFF0C\u30A2\u30CE\u30C6\u30FC\u30BF\u306E\u30D7\u30ED\u30F3\u30D7\u30C8\u3082\u76F4\u3059\u3053\u3068" })] })),
     },
     {
         id: 's07',
@@ -184,7 +184,7 @@ const slides = [
         id: 's09',
         chapter: '手法',
         sec: '予測可能性',
-        title: '未来を写した記憶ラベルをはじく',
+        title: '未来の行動を書き写した記憶ラベルをはじく',
         msg: 'アノテータは先の行動を知っているので，答えを記憶に書けてしまう',
         steps: 2,
         body: () => (jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [jsxRuntimeExports.jsxs(Svg, { w: 1184, h: 274, children: [jsxRuntimeExports.jsx("text", { x: 190, y: 24, textAnchor: "middle", fontSize: 20, fontWeight: 700, fill: palette.navy, children: "\u8A18\u61B6\u30E9\u30D9\u30EB\u306E\u4E2D\u8EAB" }), jsxRuntimeExports.jsx("text", { x: 592, y: 24, textAnchor: "middle", fontSize: 20, fontWeight: 700, fill: palette.navy, children: "\u5B66\u7FD2\u4E2D\uFF08\u30E9\u30D9\u30EB\u3092\u5165\u529B\uFF09" }), jsxRuntimeExports.jsx("text", { x: 994, y: 24, textAnchor: "middle", fontSize: 20, fontWeight: 700, fill: palette.navy, children: "\u5B9F\u884C\u6642\uFF08\u81EA\u5206\u306E\u8A18\u61B6\u3092\u5165\u529B\uFF09" }), jsxRuntimeExports.jsx(SvgBox, { x: 0, y: 40, w: 360, h: 84, label: "\u300C\u6B21\u306F\u62BC\u3059\u300D", sub: "\u672A\u6765\u306E\u884C\u52D5\u306E\u66F8\u304D\u5199\u3057", anchor: "leak" }), jsxRuntimeExports.jsx(Arrow, { x1: 366, y1: 82, x2: 414, y2: 82 }), jsxRuntimeExports.jsx(SvgBox, { x: 422, y: 40, w: 340, h: 84, label: "\u884C\u52D5\u306E\u305A\u308C\u306F 0", sub: "\u7B54\u3048\u3092\u898B\u3066\u3044\u308B\u3060\u3051", anchor: "leak-train" }), jsxRuntimeExports.jsx(Arrow, { x1: 768, y1: 82, x2: 816, y2: 82, n: 1 }), jsxRuntimeExports.jsx(SvgBox, { x: 824, y: 40, w: 360, h: 84, label: "\u2717 \u66F8\u3051\u306A\u3044", sub: "\u672A\u6765\u306F\u898B\u3048\u306A\u3044", n: 1, anchor: "leak-test" }), jsxRuntimeExports.jsx(SvgBox, { x: 0, y: 148, w: 360, h: 84, label: "\u56DE\u6570\u3068\u6642\u523B\u4ED8\u304D\u306E\u4F4D\u7F6E", sub: "\u89B3\u6E2C\u304B\u3089\u5206\u304B\u308B\u60C5\u5831", tone: "accent", n: 1 }), jsxRuntimeExports.jsx(Arrow, { x1: 366, y1: 190, x2: 414, y2: 190, n: 1 }), jsxRuntimeExports.jsx(SvgBox, { x: 422, y: 148, w: 340, h: 84, label: "\u884C\u52D5\u3092\u518D\u73FE\u3067\u304D\u308B", tone: "accent", n: 1 }), jsxRuntimeExports.jsx(Arrow, { x1: 768, y1: 190, x2: 816, y2: 190, n: 1 }), jsxRuntimeExports.jsx(SvgBox, { x: 824, y: 148, w: 360, h: 84, label: "\u25CB \u66F8\u3051\u308B", sub: "\u89B3\u6E2C\u3068\u524D\u306E\u8A18\u61B6\u304B\u3089\u66F4\u65B0\u3059\u308B", tone: "accent", n: 1 }), jsxRuntimeExports.jsx("text", { x: 1184, y: 264, textAnchor: "end", fontSize: 18, fill: palette.ink, children: "\u6982\u5FF5\u56F3\uFF08\u5B9F\u6E2C\u30C7\u30FC\u30BF\u3067\u306F\u306A\u3044\uFF09" })] }), jsxRuntimeExports.jsx(Equation, { n: 2, size: 30, anchor: "pred-eq", label: "\u30DD\u30EA\u30B7\u30FC\u304C\u66F8\u3044\u305F\u8A18\u61B6\u3068\u30E9\u30D9\u30EB\u306E\u305A\u308C D\u2098 \u306E\u5E73\u5747", tex: String.raw `\mathcal{L}_{\mathrm{pred}} = \frac{1}{N}\sum_{t} \mathcal{D}_m\!\left(\htmlData{anchor=m-pol}{m_t},\; \htmlData{anchor=m-label}{\tilde m_t}\right)` })] })),
@@ -201,7 +201,7 @@ const slides = [
                         ['Init', '自分で書いた記憶', 'デモ 5 本で作って固定'],
                         ['MEMI', '自分で書いた記憶', 'Init から 5 回更新'],
                     ], highlightRow: 2, rowAnchors: { 0: 'row-full', 1: 'row-init', 2: 'row-memi' } }), jsxRuntimeExports.jsx(Step, { n: 1, children: jsxRuntimeExports.jsx(KeyPoints, { columns: 2, numbered: false, points: [
-                            { title: 'Plan', text: '言葉のサブゴールを選ぶ', anchor: 'plan' },
+                            { title: 'Plan', text: '自然言語のサブゴールを選ぶ', anchor: 'plan' },
                             { title: 'Act', text: '手先の目標位置を直接出す', anchor: 'act' },
                         ] }) }), jsxRuntimeExports.jsx(Note, { label: "\u8A66\u884C", children: "RoboMME \u306F\u5404 50 \u56DE\uFF0CMIKASA-Robo \u306F\u5404 100 \u56DE" })] })),
     },
@@ -252,7 +252,7 @@ const slides = [
         chapter: '実験',
         sec: '3 つの原則',
         title: '十分性と予測可能性は外すと下がる',
-        msg: '必要性は成功率をほぼ変えず，記憶を小さくする',
+        msg: '必要性は成功率をほぼ変えず，記憶のフィールドを減らす',
         steps: 1,
         body: () => (jsxRuntimeExports.jsx(TwoColumn, { split: 0.62, gap: 40, left: jsxRuntimeExports.jsx(GroupedBars, { w: 710, h: 450, title: "\u539F\u5247\u3092 1 \u3064\u305A\u3064\u5916\u3057\u305F\u3068\u304D\u306E\u5E73\u5747\u6210\u529F\u7387\uFF08%\uFF09", groups: PRINCIPLES.groups, series: [
                     { name: '十分性なし', values: PRINCIPLES.noS, color: '#6f86b5' },
@@ -287,12 +287,12 @@ const slides = [
         chapter: 'まとめ',
         sec: '限界と次の実験',
         title: 'まだ確かめられていないこと',
-        msg: 'デモが必要で，毎ステップの推論が重く，長いタスクは未検証',
+        msg: 'デモが必要で，毎ステップの推論は計算コストが大きく，長いタスクは未検証',
         steps: 1,
         body: () => (jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [jsxRuntimeExports.jsx(KeyPoints, { columns: 3, points: [
                         { title: 'デモが必要', text: '行動の誤りを見つけるには，エキスパートのデモが要る', anchor: 'lim-demo' },
-                        { title: '推論が重い', text: '毎ステップ推論モデルを動かす．小さいモデルへの蒸留が案', anchor: 'lim-cost' },
-                        { title: '長いタスク', text: '記憶の更新が長い系列でも保つかは未検証', anchor: 'lim-long' },
+                        { title: '推論の計算コスト', text: '毎ステップ推論モデルを動かす．小さいモデルへの蒸留が案', anchor: 'lim-cost' },
+                        { title: '長いタスク', text: '記憶の更新が長い系列にも汎化するかは未検証', anchor: 'lim-long' },
                     ] }), jsxRuntimeExports.jsxs(Svg, { n: 1, w: 1184, h: 110, anchor: "swap-test", children: [jsxRuntimeExports.jsx(SvgBox, { x: 0, y: 8, w: 530, h: 88, label: "\u4ECA\u56DE\u306E TrackCube", sub: "\u5165\u308C\u66FF\u3048 5 \u56DE\u3067\uFF0CMEMI \u306F 10 \u56DE\u4E2D 7 \u56DE\u6210\u529F" }), jsxRuntimeExports.jsx(Arrow, { x1: 542, y1: 52, x2: 642, y2: 52 }), jsxRuntimeExports.jsx(SvgBox, { x: 654, y: 8, w: 530, h: 88, label: "\u8457\u8005\u304C\u6319\u3052\u308B\u6B21\u306E\u5B9F\u9A13", sub: "\u5165\u308C\u66FF\u3048\u306E\u56DE\u6570\u3092\u5897\u3084\u3057\u3066\uFF0C\u6B63\u78BA\u3055\u3092\u6E2C\u308B", tone: "accent", anchor: "swap-ten" })] }), jsxRuntimeExports.jsx(Callout, { n: 1, tone: "blue", title: "\u89E3\u8AAC\u8005\u306E\u8AAD\u307F", anchor: "read", children: "\u5165\u308C\u66FF\u3048 10 \u56DE\u306A\u3089\u7D04 5 \u5272\u304C\u76EE\u5B89\uFF0E\u5927\u304D\u304F\u4E0B\u56DE\u308C\u3070\uFF0C\u9577\u3044\u30BF\u30B9\u30AF\u306B\u5F31\u3044" })] })),
     },
     {
@@ -303,8 +303,8 @@ const slides = [
         msg: '記憶ラベルを固定せず，ポリシーと一緒に直していく',
         body: () => (jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [jsxRuntimeExports.jsx(KeyPoints, { columns: 3, points: [
                         { title: '逆問題', text: 'デモの行動から，必要だった記憶を逆算する', anchor: 'sum-inv' },
-                        { title: '3 つの原則', text: '行動のずれ，記憶のずれ，使わないフィールドで記憶を測る', anchor: 'sum-pri' },
-                        { title: '両方を直す', text: '失敗の批評文で，ラベルを作る側と使う側を書き直す', tone: 'accent', anchor: 'sum-fix' },
+                        { title: '3 つの原則', text: '行動のずれ，記憶のずれ，使わないフィールドで記憶の良さを測る', anchor: 'sum-pri' },
+                        { title: '両方を直す', text: '失敗のフィードバックで，アノテータとポリシーのプロンプトを書き直す', tone: 'accent', anchor: 'sum-fix' },
                     ] }), jsxRuntimeExports.jsxs(Row, { gap: 80, justify: "center", style: { marginTop: 20 }, children: [jsxRuntimeExports.jsx(Stat, { value: "97.0%", label: "RoboMME\u30FBAct \u306E\u5E73\u5747\u6210\u529F\u7387", sub: "Astra\uFF0C16 \u30BF\u30B9\u30AF", tone: "accent", anchor: "sum-act" }), jsxRuntimeExports.jsx(Stat, { value: "17 / 20", label: "\u5B9F\u6A5F\u306E\u6210\u529F\u56DE\u6570", sub: "TrackCube \u3068 DrawPattern", tone: "accent", anchor: "sum-real" })] })] })),
     },
 ];
